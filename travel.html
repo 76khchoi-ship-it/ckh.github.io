@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Story | Honey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --warm-bg: #F8F5F2; 
+            --white: #ffffff;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --honey-point: #f39c12;
+            --primary-accent: #475569; 
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: var(--warm-bg);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(248, 245, 242, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.2rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: 'Nanum Myeongjo', serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary-accent);
+            text-decoration: none;
+        }
+
+        .back-link {
+            text-decoration: none;
+            color: var(--honey-point);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .travel-header {
+            padding: 10rem 10% 4rem;
+            text-align: center;
+        }
+
+        .travel-header h1 {
+            font-family: 'Nanum Myeongjo', serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .travel-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            padding: 0 10% 8rem;
+        }
+
+        .travel-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .travel-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .travel-info {
+            padding: 2.5rem;
+        }
+
+        .travel-info h3 {
+            font-family: 'Nanum Myeongjo', serif;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            color: var(--honey-point);
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .description {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        footer { text-align: center; padding: 4rem; color: var(--text-muted); border-top: 1px solid #eee; }
+
+        @media (max-width: 600px) {
+            .travel-grid { grid-template-columns: 1fr; padding: 0 5% 5rem; }
+            .travel-header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">HONEY</a>
+        <a href="index.html" class="back-link">← 메인으로 돌아가기</a>
+    </nav>
+
+    <header class="travel-header">
+        <h1>Travel Story</h1>
+        <p>익숙한 곳을 떠나 낯선 곳에서 발견한 저의 기록들입니다.</p>
+    </header>
+
+    <main class="travel-grid">
+        <article class="travel-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Santorini_Panorama_at_Night_2.jpg/800px-Santorini_Panorama_at_Night_2.jpg" class="travel-img">
+            <div class="travel-info">
+                <span class="tag">GREECE, SANTORINI</span>
+                <h3>산토리니의 푸른 위로</h3>
+                <p class="description">하얀 벽과 파란 지붕 사이로 부는 바람은 복잡했던 생각들을 깨끗이 씻어주었습니다. 멈춤의 미학을 배운 곳입니다.</p>
+            </div>
+        </article>
+
+        <article class="travel-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Grand_Canyon_at_sunset.jpg/800px-Grand_Canyon_at_sunset.jpg" class="travel-img">
+            <div class="travel-info">
+                <span class="tag">USA, GRAND CANYON</span>
+                <h3>캐년에서 만난 겸손</h3>
+                <p class="description">수억 년의 시간이 빚어낸 거대한 협곡 앞에서 인간의 고민이 얼마나 작은 것인지 깨닫게 되었습니다.</p>
+            </div>
+        </article>
+
+        <article class="travel-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kyoto_Kiyomizu_2010.jpg/800px-Kyoto_Kiyomizu_2010.jpg" class="travel-img">
+            <div class="travel-info">
+                <span class="tag">JAPAN, KYOTO</span>
+                <h3>교토의 정적인 시간</h3>
+                <p class="description">오래된 절의 고요함 속에서 나 자신과 대화하는 시간을 가졌습니다. 비움으로써 채우는 지혜를 얻었습니다.</p>
+            </div>
+        </article>
+
+        <article class="travel-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Mont-Saint-Michel_vu_du_ciel.jpg/800px-Mont-Saint-Michel_vu_du_ciel.jpg" class="travel-img">
+            <div class="travel-info">
+                <span class="tag">FRANCE, MONT SAINT-MICHEL</span>
+                <h3>몽생미셸의 신비</h3>
+                <p class="description">바다 위에 떠 있는 수도원의 풍경은 마치 동화 속에 들어온 듯한 신비로움과 경외감을 주었습니다.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 HONEY. THE JOURNEY GOES ON.</p>
+    </footer>
+</body>
+</html>
